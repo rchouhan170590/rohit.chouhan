@@ -11,19 +11,29 @@ Personal portfolio site and résumé for Rohit Chouhan — AI Engineer.
 
 No build step — plain HTML/CSS/JS, safe to deploy as-is on GitHub Pages.
 
-## Deploy to GitHub Pages (user site)
+## Deploy to GitHub Pages
 
-1. Create a GitHub repo named exactly `rchouhan170590.github.io` (this exact name is what makes it a *user* site served at `https://rchouhan170590.github.io/`, no project-page path needed).
-2. Push this project to it:
-   ```bash
-   git remote add origin https://github.com/rchouhan170590/rchouhan170590.github.io.git
-   git branch -M main
-   git push -u origin main
-   ```
-3. GitHub Pages is enabled automatically for `<username>.github.io` repos, serving from `main` / root. If it doesn't auto-enable, go to **Settings → Pages** and set Source to `main` branch, `/ (root)`.
-4. Site goes live at `https://rchouhan170590.github.io/` within a minute or two.
+This project lives in the `rohit.chouhan` repo (`origin`), so it is served as a **project page** at:
 
-If you'd rather keep this as a regular project repo (any name), enable Pages the same way in Settings — it will instead be served at `https://rchouhan170590.github.io/<repo-name>/`.
+**https://rchouhan170590.github.io/rohit.chouhan/**
+
+To publish:
+
+1. Push to `main` (already done): `git push origin main`.
+2. On GitHub go to **Settings → Pages**, set Source to *Deploy from a branch*, branch `main`, folder `/ (root)`, and save.
+3. The site goes live at https://rchouhan170590.github.io/rohit.chouhan/ within a minute or two.
+
+All links in the site are relative, so the `/rohit.chouhan/` path prefix works without changes.
+
+### Want it at the root instead?
+
+To serve from `https://rchouhan170590.github.io/` (no path), create a repo named exactly
+`rchouhan170590.github.io`, then repoint and push:
+
+```bash
+git remote set-url origin git@github-personal:rchouhan170590/rchouhan170590.github.io.git
+git push -u origin main
+```
 
 ## Updating the résumé PDF
 
