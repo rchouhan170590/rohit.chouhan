@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Rohit Chouhan — Résumé</title>
+<meta name="description" content="Résumé of Rohit Chouhan, AI Engineer at Basys.ai. Previously Qure.ai and NeuroDiscovery.ai." />
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/resume.css" />
+</head>
+<body>
+
+<div class="resume-toolbar">
+  <a href="index.html" class="back">← Back to site</a>
+  <div class="toolbar-actions">
+    <a href="assets/resume/Rohit_Chouhan_Resume.pdf" class="primary" download>Download PDF</a>
+    <button onclick="window.print()">Print</button>
+  </div>
+</div>
+
+<div class="page">
+  <div class="r-header">
+    <div>
+      <h1>Rohit Chouhan</h1>
+      <div class="r-title">AI Engineer · 5+ years of experience</div>
+    </div>
+    <div class="r-contact">
+      +91 9198960554<br />
+      <a href="mailto:rohit170590@gmail.com">rohit170590@gmail.com</a><br />
+      <a href="https://github.com/rchouhan170590" target="_blank" rel="noopener">github.com/rchouhan170590</a><br />
+      <a href="https://linkedin.com/in/chouhanrohit" target="_blank" rel="noopener">linkedin.com/in/chouhanrohit</a>
+    </div>
+  </div>
+
+  <p class="r-summary">
+    AI Engineer with more than five years of building machine learning and LLM systems for
+    healthcare and insurance. Right now I build the technology that lets large language models
+    adjudicate insurance claims and assess risk at Basys.ai. Before this I shipped medical
+    imaging AI to hospitals worldwide at Qure.ai and ran healthcare data engineering at
+    NeuroDiscovery.ai. Computer Science, IIT Kanpur.
+  </p>
+
+  <div class="r-section">
+    <div class="r-section-title">Professional Experience</div>
+
+    <div class="r-entry">
+      <div class="r-entry-head">
+        <div><span class="r-role">AI Engineer</span> at <span class="r-org">Basys.ai</span><span class="r-badge">Current</span></div>
+        <span class="r-date">Mar 2025 to Present</span>
+      </div>
+      <div class="r-subtitle">India</div>
+      <ul class="r-list">
+        <li>Build the core technology behind Basys, using <strong>large language models</strong> to adjudicate insurance claims and assess risk on their own.</li>
+        <li>Run structured experiments across models and prompting approaches to push accuracy up while keeping latency and cost down.</li>
+        <li>Build complete solutions that read insurance policies ranging from <strong>ten to well over a hundred pages</strong> and reason about what they say.</li>
+        <li>Orchestrate long running, fault tolerant pipelines with <strong>Temporal</strong>.</li>
+        <li>Own how these pipelines behave in production, with observability built on <strong>Grafana, Grafana Alloy, Prometheus, and Loki</strong>.</li>
+      </ul>
+    </div>
+
+    <div class="r-entry">
+      <div class="r-entry-head">
+        <div><span class="r-role">Data Engineer</span> at <span class="r-org">NeuroDiscovery.ai</span></div>
+        <span class="r-date">Nov 2024 to Mar 2025</span>
+      </div>
+      <div class="r-subtitle">India</div>
+      <ul class="r-list">
+        <li>Moved structured and unstructured data, including DICOMs, PDFs, and images, out of hospital EHR and PACS systems. Individual clients ran from <strong>200 GB to 20 TB</strong> and past <strong>500 million rows</strong>.</li>
+        <li>Built a HIPAA compliant de-identification tool that processed two million rows in half an hour, turning a <strong>two week job into two or three days</strong>.</li>
+        <li>Built an automated quality checker that reviews de-identified data and writes its own audit report.</li>
+        <li>Wrote the SQL that populated the unified data model from de-identified EHR sources, and built the ETL pipelines feeding the data lake.</li>
+        <li>Led a team of five building a framework to prove that de-identification actually worked.</li>
+      </ul>
+    </div>
+
+    <div class="r-entry">
+      <div class="r-entry-head">
+        <div><span class="r-role">AI Engineer, QMSK Lead</span> at <span class="r-org">Qure.ai</span></div>
+        <span class="r-date">Jun 2021 to Oct 2024</span>
+      </div>
+      <div class="r-subtitle">India</div>
+      <ul class="r-list">
+        <li>Owned the global rollout of the Qure product, both on hospital servers and in the cloud.</li>
+        <li>Built automated report generation over <strong>gRPC</strong> that returned results in under two seconds, for more than <strong>25,000 patients a day</strong>.</li>
+        <li>Designed the APIs and wrote the tests, reaching <strong>97 percent coverage</strong>.</li>
+        <li>Built a small service that collected debugging context whenever something failed, saving developers around half an hour each time.</li>
+        <li>Built EHR integrations with Mirth Connect and C# Windows apps so critical patients got seen first.</li>
+        <li>Set up monitoring with Datadog and Slack alerts, secured access with Teleport, and automated deploys with Docker, which cut deployment time by <strong>half</strong>.</li>
+        <li>Wrote sync packages that reconciled data from more than a <strong>hundred on-premise sites</strong> back to the cloud, including the tricky foreign key resolution.</li>
+      </ul>
+    </div>
+
+    <div class="r-entry">
+      <div class="r-entry-head">
+        <div><span class="r-role">Software Engineer, Intern</span> at <span class="r-org">Société Générale</span></div>
+        <span class="r-date">May 2020 to Jul 2020</span>
+      </div>
+      <div class="r-subtitle">India</div>
+      <ul class="r-list">
+        <li>Built a Visual Studio extension in C# that stored server connection strings safely and only revealed passwords after system authentication.</li>
+        <li>Turned a one to two hour manual chore into a single click, and it reached more than 120 installs.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="r-section">
+    <div class="r-section-title">Selected Project</div>
+    <div class="r-entry">
+      <div class="r-entry-head">
+        <div><span class="r-role">Founding Engineer</span> at <span class="r-org">zonov.ai</span></div>
+        <span class="r-date">2024 to 2025</span>
+      </div>
+      <div class="r-subtitle">Hospital workflow platform · piloted with 3 hospitals · led a team of 8</div>
+      <ul class="r-list">
+        <li>Built a platform that connected the parts of a hospital that normally never talk to each other, integrating directly with lab machines like CBC analysers and with radiology systems.</li>
+        <li>Built pharmacy vendor management to make procurement and vendor coordination less painful.</li>
+        <li>Shipped a browser extension for the software hospitals already use that listens to voice and fills in the forms for you.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="r-two-col">
+    <div class="r-section">
+      <div class="r-section-title">Education</div>
+      <div class="r-entry">
+        <div class="r-entry-head">
+          <div><span class="r-role">B.Tech, Computer Science and Engineering</span></div>
+          <span class="r-date">2017 to 2021</span>
+        </div>
+        <div class="r-subtitle">IIT Kanpur, India · CGPA 7.0/10.0</div>
+      </div>
+    </div>
+
+    <div class="r-section">
+      <div class="r-section-title">Publications</div>
+      <div class="r-entry">
+        <div class="r-entry-head">
+          <div><span class="r-role">qCT MRMC Abstract, ECR'23</span></div>
+          <span class="r-date">2023</span>
+        </div>
+        <div class="r-subtitle">European Society of Radiology · Qure.ai</div>
+        <ul class="r-list">
+          <li>Using an AI algorithm to help radiologists catch pulmonary nodules in chest CT scans, a multi reader multi case study.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="r-section">
+    <div class="r-section-title">Technical Skills</div>
+    <dl class="r-skills-grid">
+      <dt>Languages</dt><dd>Python, Go, C, C++, Bash</dd>
+      <dt>AI and LLM</dt><dd>Prompt Engineering, LLM Evaluation, RAG, Model Experimentation</dd>
+      <dt>Orchestration</dt><dd>Temporal, Docker, Kubernetes, Jenkins, Teleport</dd>
+      <dt>Observability</dt><dd>Grafana, Grafana Alloy, Prometheus, Loki, Datadog</dd>
+      <dt>Databases</dt><dd>PostgreSQL, SQL, NoSQL, Redis</dd>
+      <dt>Frameworks</dt><dd>gRPC, Django, Mirth Connect</dd>
+    </dl>
+  </div>
+
+  <div class="r-section">
+    <div class="r-section-title">Writing</div>
+    <div class="r-entry">
+      <ul class="r-list">
+        <li>I write about engineering problems on Medium, from PySpark and Elasticsearch to medical imaging performance. <a href="https://medium.com/@rohit170590" target="_blank" rel="noopener">medium.com/@rohit170590</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
